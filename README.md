@@ -7,7 +7,6 @@ Este repositorio contiene ejercicios y proyectos relacionados con Big Data para 
 Cada carpeta `semana<N>` contiene los trabajos y resúmenes correspondientes a esa semana del curso.
 
 -   **`data_airbnb_mexico/`**: Contiene los datasets de Airbnb para la Ciudad de México utilizados en el análisis.
--   **`libros/`**: Material de lectura y consulta.
 -   **`semana2/`**: Resúmenes y trabajos de la segunda semana.
 -   **`semana3/`**: Contiene el desarrollo de un reporte sobre arquitecturas de Big Data, aplicando los conceptos a un caso de estudio con datos de Airbnb.
     -   `introduccion.md`: Introducción al concepto de arquitectura de Big Data.
